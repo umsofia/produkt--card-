@@ -34,8 +34,12 @@ modalOverlay.classList.add("modal--open");
 registerForm.addEventListener("submit", () => {});
 //1 сначала я хочу получить данные из формы,когда пользователь нажимает на кнопку "зарегистрироваться" и отправляет форму 
 const formData = new FormData(registerForm);
-console.log(formData);
-//[['name','safia'],['lastname','Malikovna']]
-//2 валидировать данные,которые ввел пользовател
+console.log(formData);массив ключа и значения
+console.log(formData.get (firstName))
+const formValues = Object.fromEntries(formData.entries());
+
+//2 валидировать данные,которые ввел пользователь
+\\проверяем правильность всех полей формы с помощью метода
+
+
 //отправляем данные на сервер
-function
