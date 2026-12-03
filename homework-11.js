@@ -40,6 +40,11 @@ const formValues = Object.fromEntries(formData.entries());
 
 //2 валидировать данные,которые ввел пользователь
 \\проверяем правильность всех полей формы с помощью метода
+if(!registorForm.checkValidity()){
+  console.log("форма не валидна");
+  alert("форма невалидна,заполните корректно");
+  registerForm/reportValidity();
 
+}
 
 //отправляем данные на сервер

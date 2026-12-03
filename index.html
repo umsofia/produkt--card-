@@ -47,7 +47,7 @@
                 id="email"
                 name="email"
                 type="email"
-                placeholder="sofia29056@gmail.com"
+                placeholder="Введите Email..."
                 minlength="4"
                 required
               />
@@ -103,11 +103,146 @@
        <p class="modal__description">Пожалуйста, заполните данные для создания аккаунта</p>
        <form class="registration-form"id="registration-form">
         <div class="registration-form__row">
+
          <div class="registration-form__field">
           <label class="registration-form__label" 
           for="first-name">
           Имя пользователя
           </label>
+          
+           <input
+           class="registration-form__input"
+           id="first-name"
+           name="firstName"
+           type="text"
+           placeholder="Введите имя"
+         />
+         </div>
+
+         <div class="registration-form__field">
+          <label class="registration-form__label" 
+
+           class="registration-form__input"
+           id="last-name"
+           name="lastName"
+           type="text"
+           placeholder="Введите фамилию"
+           minlength="2"
+           maxlength="30"
+           required
+         />
+        </div>
+        
+
+
+         <div class="registration-form__field">
+          <label class="registration-form__label" 
+
+          for="birth-date">
+          Дата рождения
+          </label>
+          <input
+           class="registration-form__input"
+           id="birth-date"
+           name="birthDate"
+           type="date"
+           placeholder="Введите дату"
+            required
+         />
+         </div>
+
+
+         <div class="registration-form__field">
+          <label class="registration-form__label" 
+
+          for="login">Логин</label>
+          <input
+           class="registration-form__input"
+           id="login"
+           name="login"
+           type="text"
+           placeholder="Придумайте логин"
+           minlength="4"
+           maxlength="20"
+          required
+         />
+         </div>
+
+
+         <div class="registration-form__field">
+          <label class="registration-form__label" 
+
+          for="password">
+          Пароль
+           </label>
+
+          <input
+           class="registration-form__input"
+           id="password"
+           name="password"
+           type="password"
+           placeholder="Минимум 6 символов"
+           minlength="6"
+          
+          required
+         />
+         </div>
+
+
+         <div class="registration-form__field">
+          <label class="registration-form__label" 
+
+          for="repeat-password">
+           Повторите пароль
+           </label>
+
+          <input
+           class="registration-form__input"
+           id="repeat-password"
+           name="repeat-password"
+           type="password"
+           placeholder="Введите пароль еще раз"
+           minlength="6"
+          
+          required
+         />
+         </div>
+
+
+
+
+        
+
+
+           <div class="registration-form__field">
+          <label class="registration-form__label" 
+          for="last-name">
+          Фамилия
+          </label>
+          
+          <input
+           class="registration-form__input"
+           id="last-name"
+           name="lastName"
+           type="text"
+           placeholder="Введите фамилию"
+
+
+
+
+
+
+
+
+
+             <form class="registration-form"id="registration-form">
+        <div class="registration-form__row">
+         <div class="registration-form__field">
+          <label class="registration-form__label" 
+          for="first-name">
+          Имя пользователя
+          </label>
+          
           <input
            class="registration-form__input"
            id="first-name"
