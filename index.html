@@ -19,10 +19,11 @@
         <div class="footer__container">
             <div class="footer__info">
             <h2 class=footer__title>Product Cards</h2>
+            
               
 
 
-            <p class="footer__text">У нас самые лучшие подукты Длякожи!</p>
+            <p class="footer__text">У нас самые лучшие подукты Для кожи!</p>
             <div class="footer__socials">
             <a class="footer__social-link"href="#" aria-label="Telegram">
                 <img
@@ -31,17 +32,24 @@
                 alt="Telegram"
                 />
             </a>
-            <a class="footer__social-link" href="#" aria-label="мах">
-                <img class="footer__social-icon" src="./images/мах.svg" alt="мах" />
-                <a href="https://www.facebook.com/" class="footer__social-link">Facebook</a>
-                <a href="https://twitter.com/" class="footer__social-link">Twitter</a>
+            
+<a class="footer__social-link" href="#" aria-label="Telegram">
+  <img class="footer__social-icon" src="./images/telegram.svg" alt="Telegram" />
+</a>
+<a class="footer__social-link" href="#" aria-label="MAX">
+  <img class="footer__social-icon" src="./images/мах.svg" alt="MAX" />
+</a>
+<a href="https://www.facebook.com/" class="footer__social-link">Facebook</a>
+<a href="https://twitter.com/" class="footer__social-link">Twitter</a>
 
             </a>
             </div>
-            /</div>
-            цетраьная колонка футера
-            <div class="footer__form" id="subscribe-form">
-              <label class="visually-hidden" for="email"> Email </label">Подпишись на рассылку</label>
+            </div>
+           <!--цетральная колонка футера--> 
+            <form class="footer__form" id="subscribe-form">
+              
+              <label class="visually-hidden" for="email">Подпишись на рассылку</label>
+
               <input
                 class="footer__input"
                 id="email"
@@ -51,18 +59,20 @@
                 minlength="4"
                 required
               />
+              
+             
+
               <button class="footer__button" 
               type="submit">Подписаться</button>
             </form>
 
-
+            
             <button 
             class="registration-button"
             id="registration-btn"
-            type="button"></button>
+            type="button">
 
-            Регистрация
-          </button>
+            Регистрация </button>
           </div>
 
 
@@ -72,7 +82,7 @@
        </nav>
        </div>
 
-       <--Нижняя часть-->
+      <!-- нижняя часть футера -->
        <div class="footer__bottom">
         <div class="footer__line"></div>
 
@@ -82,23 +92,24 @@
        </div>
      </footer>
 
-     <div class="modal modal--open" id="rgistration-modal">
-      div class="modal__overlay"></div>
+     <div class="modal modal--open" id="registration-modal">
+     <div class="modal__overlay"></div>
+
       <div
-       class="modal__content">
+       class="modal__content"
        role="dialog"
        aria-modal="true"
        aria-labelledby="registration-title"
        >
-       <button>
+       <button
         
         class="modal__close"
         type="button"
         aria-label="Закрыть модальное окно"
         >
-        &rtimes;
+        &times;
        </button>
-       <h2> class="modal__title"></h2>
+       <h2 class="modal__title"
        id="registration-title">Регистрация</h2>
        <p class="modal__description">Пожалуйста, заполните данные для создания аккаунта</p>
        <form class="registration-form"id="registration-form">
@@ -121,7 +132,11 @@
 
          <div class="registration-form__field">
           <label class="registration-form__label" 
+          for="last-name">
+          Фамилия
+          </label>
 
+          <input
            class="registration-form__input"
            id="last-name"
            name="lastName"
@@ -131,7 +146,7 @@
            maxlength="30"
            required
          />
-        </div>
+     </div>
         
 
 
@@ -199,7 +214,7 @@
           <input
            class="registration-form__input"
            id="repeat-password"
-           name="repeat-password"
+           name="repeatPassword"
            type="password"
            placeholder="Введите пароль еще раз"
            minlength="6"
@@ -213,49 +228,7 @@
 
         
 
-
-           <div class="registration-form__field">
-          <label class="registration-form__label" 
-          for="last-name">
-          Фамилия
-          </label>
-          
-          <input
-           class="registration-form__input"
-           id="last-name"
-           name="lastName"
-           type="text"
-           placeholder="Введите фамилию"
-
-
-
-
-
-
-
-
-
-             <form class="registration-form"id="registration-form">
-        <div class="registration-form__row">
-         <div class="registration-form__field">
-          <label class="registration-form__label" 
-          for="first-name">
-          Имя пользователя
-          </label>
-          
-          <input
-           class="registration-form__input"
-           id="first-name"
-           name="first-name"
-            type="text"
-            placeholder="Введите имя"
-
-
-
-                <a href="https://www.facebook.com/" class="footer__social-link">Facebook</a>
-                <a href="https://twitter.com/" class="footer__social-link">Twitter</a>
-
-    <button id="change=Color=Button">сменить цвет каточки</button>
+<button id="change-Color-card">сменить цвет каточки</button>
 
     <div class="container">
       <h1 class="title">Выбери свой продукт</h1>
@@ -313,7 +286,7 @@
             alt="фото увлажняющего мусса"
           />
           <p class="card__skin-type">для нормальной кожи</p>
-          <h2 class="card__product-name">Увложняющий мусс</h2>
+          <h2 class="card__product-name">Увлажняющий мусс</h2>
           <p class="card__main-text">
             Интенсивно очищает, не повреждает защитный барьер кожи.
           </p>
@@ -329,9 +302,9 @@
 
         <li class="product-list__card-item card">
           <img
-            class="card__ image-container"
+            class="card__image-container"
             src="./images/photo 4.png"
-            alt="фото подарочного набоа №1"
+            alt="фото подарочного набора №1"
           />
           <p class="card__skin-type">для нормальной кожи</p>
           <h2 class="card__product-name">Подарочный набор №1</h2>
@@ -368,6 +341,6 @@
         </li>
       </ul>
     </div>
-    <script src="main.js"></script>
+    <script src="homework-11.js"></script>
   </body>
 </html>
