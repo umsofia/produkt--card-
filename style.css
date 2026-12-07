@@ -63,18 +63,9 @@ body {
 }
 /* Modal  */
 .modal {
-  position: relative;
+  position: fixed;
   inset: 0;
   z-index: 1000;
-
-  .modal__content {
-    position: relative;
-    z-index: 1;
-    background-color: #fff;
-    border-radius: 16px;
-    padding: 40px;
-    max-width: 560px;
-  }
 
   display: none;
   align-items: center;
@@ -112,4 +103,13 @@ body {
   white-space: nowrap;
   clip: rect(0 0 0 0);
   clip-path: inset(50%);
+}
+
+.modal__content {
+  position: relative;
+  z-index: 1;
+  background-color: #fff;
+  border-radius: 16px;
+  padding: 40px;
+  max-width: 560px;
 }

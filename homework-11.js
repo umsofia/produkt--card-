@@ -18,7 +18,7 @@ form.addEventListener("submit", (event) => {
 // делаем валидацию на почту
 
 //оправляем почту на сервер
-const modal = document.querySelector(".modal");
+const modal = document.querySelector("#registration-modal");
 const registerButton = document.querySelector(".registration-button");
 const modalOverlay = document.querySelector(".modal__overlay");
 const registerForm = document.querySelector(".registration-form");
@@ -27,6 +27,7 @@ const closeBtn = document.querySelector(".modal__close");
 function openModal() {
   modal.classList.add("modal--open");
 }
+
 function closeModal() {
   modal.classList.remove("modal--open");
 }
