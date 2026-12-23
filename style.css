@@ -55,11 +55,11 @@ body {
   justify-content: center;
   align-content: center;
 }
-.card__price {
+.card__price-row {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 20px;
+  margin-top: 10px;
 }
 /* Modal  */
 .modal {
