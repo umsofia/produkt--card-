@@ -51,3 +51,32 @@ function outputLog(message) {
 }
 
 outputLog('ДЗ №4');
+
+///12 домашка////
+import{ Modal}from "./modal.js"
+import{ Form}from "./form.js"
+const registerModal = new Modal("registration-modal");
+const registerForm = new ModaForm("registration-form");
+const registerBtn = document.getElementById("registration-btn");
+
+registerBtn.addEventListener("click",()=>{
+  registerModal.open();
+  });
+  registerForm.form.addEventListener("submit",Event)=>{event.preventDefault();
+    //1) валидируем форму
+    if(!registerForm.isFormValid()){
+      alert("Форма невалидна,заполните корректно");
+      return;
+    }
+    //2) получаем данные из формы
+    const values = registerForm.getFormData();
+
+    if (values.password!==values.repeatPassword){
+      alert("Пароли не совподают");
+    }
+    delete values.password;
+     delete values.repeatPassword;
+
+
+
+    }
